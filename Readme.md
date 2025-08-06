@@ -17,6 +17,9 @@ Welcome to the coding assessment l2. We are excited to see your skills in action
 Take a moment to review the project structure:
 
         project-root/
+        |--assets/
+            |--icons/
+            |--images
         |-- index.html
         |-- style.css
         |-- script.js
